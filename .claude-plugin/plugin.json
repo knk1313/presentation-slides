@@ -1,0 +1,9 @@
+{
+  "name": "presentation-slides",
+  "description": "発表スライドを、聴衆とコアメッセージから設計し、1枚1メッセージのアウトラインを確かめてから作るスキル",
+  "author": {
+    "name": "Yuta Kondo"
+  },
+  "repository": "https://github.com/knk1313/presentation-slides",
+  "version": "0.1.0"
+}

@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# ワークフローの権限は、コードを読むことだけにする
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      # 設定が JSON として読めること
+      - run: jq empty .claude-plugin/plugin.json .claude-plugin/marketplace.json
+      # SKILL.md の name がスキルのディレクトリ名と同じこと
+      - run: grep -Eq '^name: "?presentation-slides"?$' skills/presentation-slides/SKILL.md
