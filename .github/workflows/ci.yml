@@ -17,4 +17,4 @@ jobs:
       # 設定が JSON として読めること
       - run: jq empty .claude-plugin/plugin.json .claude-plugin/marketplace.json
       # SKILL.md の name がスキルのディレクトリ名と同じこと
-      - run: grep -Eq '^name: "?presentation-slides"?$' skills/presentation-slides/SKILL.md
+      - run: grep -Eq '^name:[[:space:]]+"?presentation-slides"?$' skills/presentation-slides/SKILL.md
