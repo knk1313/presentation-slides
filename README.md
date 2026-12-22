@@ -40,6 +40,7 @@
 | パス | 内容 |
 | --- | --- |
 | `skills/presentation-slides/SKILL.md` | スキルの手順 |
+| `skills/presentation-slides/references/` | 各スライドの作り方と、発表の準備の助言 |
 | `.claude-plugin/` | Claude Codeのプラグインとマーケットプレイスの設定 |
 | `.github/workflows/release-zip.yml` | リリースのときに、Claudeアプリ用のzipを作って添付する |
 
