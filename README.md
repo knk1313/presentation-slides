@@ -33,16 +33,17 @@
 1. [Releases](https://github.com/knk1313/presentation-slides/releases)から`presentation-slides-vX.Y.Z.zip`を取る
 2. Claudeアプリの設定の、スキルの画面から、zipをアップロードする
 
-新しい版を使うときは、新しい版のzipをアップロードし直します。zipは、リリースを公開したときにGitHub Actionsが作ります。
+新しい版を使うときは、新しい版のzipをアップロードし直します。zipは、版を上げた変更が`main`に入ったときにGitHub Actionsが作ります。
 
 ## 構成
 
 | パス | 内容 |
 | --- | --- |
 | `skills/presentation-slides/SKILL.md` | スキルの手順 |
+| `skills/presentation-slides/references/` | 各スライドの作り方と、発表の準備の助言 |
 | `.claude-plugin/` | Claude Codeのプラグインとマーケットプレイスの設定 |
-| `.github/workflows/release-zip.yml` | リリースのときに、Claudeアプリ用のzipを作って添付する |
+| `.github/workflows/release.yml` | 版を上げた変更が`main`に入ったときに、タグとReleaseを作り、Claudeアプリ用のzipを添付する |
 
 ## 版の管理
 
-版は`.claude-plugin/plugin.json`の`version`と、`v0.1.0`の形のタグで管理します。変更点は、Releasesに書きます。
+版は`.claude-plugin/plugin.json`の`version`で管理し、[Semantic Versioning 2.0.0](https://semver.org/lang/ja/)に従います。スキルを変えるPRで一緒に上げます。`main`に入ると、GitHub Actionsが同じ版のタグとReleaseを作ります。変更点は[Releases](https://github.com/knk1313/presentation-slides/releases)にあります。

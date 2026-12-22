@@ -20,9 +20,8 @@
 
 ## リリース
 
-1. `.claude-plugin/plugin.json`の`version`を上げる
-2. 同じ版のタグ（`v0.1.0`の形）でReleaseを公開する。変更点はReleaseの本文に書く
-3. `release-zip.yml`が、Claudeアプリ用のzipをReleaseに添付する
+1. スキルを変えるPRの中で、`.claude-plugin/plugin.json`の`version`を上げる。上げ忘れは、CIの`version`のジョブが止める
+2. PRを`main`にマージする。`release.yml`が、同じ版のタグとReleaseを作り、Claudeアプリ用のzipを添付する。タグは手で打たない
 
 ## git操作
 
