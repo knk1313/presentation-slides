@@ -3,171 +3,131 @@ name: "presentation-slides"
 description: "発表スライドを作る・直す・構成を考えるときに使う。聴衆とコアメッセージを決め、枚数と配分を計算し、1枚1メッセージのアウトラインを確認してからスライドに落とす手順。学会・卒論修論・ゼミ・LT・社内発表・提案資料のスライド、「スライド作って」「発表資料の構成を考えて」「このスライドを見直して」と言われたときは、形式（Slides・pptx・Markdown）を問わず使う。"
 ---
 
-# 発表スライドの作り方
+# How to make presentation slides
 
-このスキルは、聴衆に伝わる発表スライドを作るための手順です。見た目より先に「誰に・何を1つ持ち帰ってもらうか」を決め、大きな形から細部へ詰めます。頭から1枚ずつ作ると、時間配分とストーリーが崩れやすいためです。
+Use this procedure to make slides that get through to the audience. Before looks, decide who the audience is and the one thing they should take home, then work from the large shape down to details. Building one slide at a time from the start tends to break the time allocation and the story.
 
-出力の形式（Slidesのアーティファクト、.pptx、Markdownなど）はこのスキルでは決めません。セッションの指示や利用者の指定に従い、このスキルは中身の設計と確認に使います。
+Reply and write the slides in the language the user writes in, unless they specify another.
 
-## 前提となる考え方
+This skill does not decide the output format (a Slides artifact, .pptx, Markdown, and so on). Follow the session's instructions and the user's choice, and use this skill to design and review the content.
 
-発表の失敗のほとんどは、話し手と聴衆の格差を軽く見ることから起きます。聴衆は話し手より知識がなく、これまでの話を忘れかけていて、先の展開を知らず、聴く動機も体調も十分ではありません。そこで、設計は「集中していない、知識の少ない聴衆」に合わせます。よく分かっている聴衆には多少退屈でも致命傷にはなりませんが、逆は伝わらないからです。
+## Underlying idea
 
-ただし、話し手が楽しく話せない設計にすると発表全体が悪くなります。発表の出来は「話し手のパフォーマンス × 資料の質」なので、利用者のスタイルの希望は尊重します。
+Most presentation failures come from underrating the gap between speaker and audience. The audience knows less than the speaker, is starting to forget what was said, does not know what comes next, and has neither full motivation nor full energy to listen. So design for an audience that is not concentrating and knows little. A knowledgeable audience being somewhat bored is not fatal, but the reverse means nothing gets through.
 
-## 手順
+However, a design the speaker cannot enjoy presenting makes the whole talk worse. A talk's quality is the speaker's performance times the material's quality, so respect the user's style preferences.
 
-### 1. 前提を決める
+## Procedure
 
-次の項目を利用者の依頼と添付から読み取ります。足りない項目のうち、設計が大きく変わるもの（聴衆、発表時間、発表の種類）だけを、まとめて1回質問します。利用者が不在なら妥当な仮定を置き、冒頭に仮定を書いて進めます。
+### 1. Set the premises
 
-- 聴衆：誰か。何をすでに知っていて、何を知らないか。
-- 発表の種類と「伝えるべきこと」：伝えるべきことは話し手が話したいことではなく、発表の種類で決まります。
-  - 採択論文の学会発表：「面白い結果が出たので論文を読んでほしい」。詳細の網羅ではない。
-  - 卒論・修論審査：「正しい手順で研究した」「自分が何をしたか理解している」。
-  - 指導教員とのミーティング：先行研究を細部まで理解したことの説明などが求められることがある。
-  - 提案・社内発表：相手に取ってほしい判断や行動。
-- 発表時間と質疑の時間。
-- 会場：対面かオンラインか。プロジェクタが暗い会場では色やアニメーションに頼れません。
-- コアメッセージ：聴衆に持ち帰ってほしいことを一文で書きます。一文にできなければ、まだ設計を始める段階ではありません。聴衆とコアメッセージは、片方を決めるともう片方が変わるので、往復して詰めます。
+Read the following from the user's request and attachments. Ask one time, all together, only about missing items that change the design greatly (audience, talk length, type of presentation). If the user is away, make reasonable assumptions, state them at the top, and proceed.
 
-### 2. 材料を列挙する
+- Audience: who they are, what they already know, and what they do not.
+- Type of presentation and what must be conveyed: what must be conveyed is set by the type of presentation, not by what the speaker wants to say.
+  - Conference talk for an accepted paper: 「面白い結果が出たので論文を読んでほしい」 (we got interesting results, so please read the paper). Not exhaustive detail.
+  - Bachelor's or master's thesis review: 「正しい手順で研究した」 (I researched by a sound procedure), 「自分が何をしたか理解している」 (I understand what I did).
+  - Meeting with a supervisor: may require things such as showing you understood prior work in fine detail.
+  - Proposal or internal talk: the decision or action you want from the other side.
+- Talk time and Q&A time.
+- Venue: in person or online. In a room with a dim projector you cannot rely on color or animation.
+- Core message: write in one sentence what you want the audience to take home. If you cannot, it is not yet time to start designing. Deciding either the audience or the core message changes the other, so go back and forth to settle them.
 
-ストーリーを考えずに、使えそうな材料をすべて書き出します。動機、背景、手法、具体例、実験結果、結果の読み方、関連研究、限界、今後の課題などです。1つの研究には複数の動機や読み方があり、どれを採用するかで話が変わるため、選ぶ前に全部並べます。
+### 2. List the material
 
-### 3. 枚数を計算し、配分を決める
+Write out all usable material without thinking about the story: motivation, background, method, concrete examples, experimental results, how to read the results, related work, limitations, future work, and so on. One piece of research has several motivations and readings, and which you adopt changes the story, so lay them all out before choosing.
 
-タイトルスライドを含めた枚数の目安です。
+### 3. Calculate the slide count and allocation
 
-| 発表時間 | 1枚あたりの時間 | 例 |
+Guideline counts, including the title slide.
+
+| Talk time | Time per slide | Example |
 |---|---|---|
-| 10分程度 | 1〜1.5分 | 10分 → 7〜10枚 |
-| 15〜30分 | 1〜2分 | 20分 → 10〜20枚 |
-| 60分以上 | 1.5〜3分 | 60分 → 20〜40枚 |
+| About 10 minutes | 1 to 1.5 minutes | 10 minutes → 7 to 10 slides |
+| 15 to 30 minutes | 1 to 2 minutes | 20 minutes → 10 to 20 slides |
+| 60 minutes or more | 1.5 to 3 minutes | 60 minutes → 20 to 40 slides |
 
-どのスライドにも最低30秒をかけます。短いと、聴衆が少しよそ見をしただけで見落とします。逆に1枚に時間がかかりすぎるのは、スライドが詰め込みすぎか、スライドにない話をトークでつないでいる印で、どちらも聴衆が追えなくなります。長い発表ほど1枚あたりの時間を延ばし、単位時間あたりの内容を減らします。
+Give every slide at least 30 seconds. Any shorter and the audience misses it by glancing away briefly. Conversely, too long on one slide signals that the slide is overpacked or that talk not on the slides is bridging it; either way the audience cannot follow. The longer the talk, the longer the time per slide and the less content per unit of time.
 
-次に、パートごとの配分を決めます。例えば研究発表なら、導入20%、手法40%、結果20%、関連研究・まとめ20%です。配分は時間だけでなく、そのパートで言えるメッセージの数も決めます。
+Next, decide the allocation per part. For a research talk, for example: introduction 20%, method 40%, results 20%, related work and summary 20%. The allocation sets not only time but also the number of messages each part can make.
 
-### 4. 構成の型を選び、アウトラインを作る
+### 4. Choose a structure and build the outline
 
-型は主に3つです。
+There are mainly three structures.
 
-- 説明型：ある概念や仕組みを理解してもらう。前提の説明が要。
-- 課題解決型：問題 → 原因 → 解決策 → 効果。前提（なぜそれが問題か）が要。
-- 実践共有型：やったこと → 分かったこと → 持ち帰れること。
+- Explanatory: help the audience understand a concept or mechanism. Explaining the premises is key.
+- Problem-solving: problem → cause → solution → effect. The premise (why it is a problem) is key.
+- Practice-sharing: what we did → what we learned → what you can take home.
 
-枚数の枠に材料を入れ、各スライドにキーメッセージを一言ずつ書きます。例：「Aは難しい」「AとBは似ている」「Bの手法をAに応用する」「具体例」「実験（実行時間）」。聴衆の知識に合わせて粒度を変え、初心者向けなら細かく、専門家向けなら前提を省きます。
+Fit the material into the slide count and write a short key message for each slide. Example: 「Aは難しい」「AとBは似ている」「Bの手法をAに応用する」「具体例」「実験（実行時間）」. Vary the granularity with the audience's knowledge: finer for beginners, with premises omitted for experts.
 
-### 5. アウトラインを確認する
+### 5. Check the outline
 
-次の順に確認します。上ほど破ってはいけない制約です。
+Check in this order. The higher the item, the less it may be broken.
 
-1. 時間内に収まるか。全体だけでなく各パートの枚数も見ます。時間超過は無益を超えて有害です。
-2. 伝えるべきことが入っているか。
-3. 一本道か。各スライドが「直前の1枚だけ」から理解できるか。聴衆は2枚以上前のことを忘れています。実際の研究が一本道でなくても、発表では刈り込みます。
-4. 具体的か。正確だが抽象的な説明より、不正確でも具体的な説明を選びます。どこで具体例を出すかをここで決めます。
-5. 難易度は適切か。全員が同意できる話から始め、最終的には聴衆が知らない所まで届けます。難しい所に長くとどまらず、上げたらすぐ下げます。全体はのこぎり型になります。
-6. 緊張は続きすぎないか。難しい・真剣なスライドが続くのは3枚程度までにし、気楽に聞けるスライドを挟みます。
+1. Does it fit the time? Look at the slide count of each part, not only the total. Running over time is worse than useless: it is harmful.
+2. Is what must be conveyed included?
+3. Is it a single path? Can each slide be understood from only the one right before it? The audience has forgotten anything 2 or more slides back. Even if the actual research was not a single path, prune it for the talk.
+4. Is it concrete? Prefer a concrete but imprecise explanation over an accurate but abstract one. Decide here where to give concrete examples.
+5. Is the difficulty right? Start with something everyone can agree on and finally reach beyond what the audience knows. Do not stay long in the hard parts; go up and come right back down. The whole takes a sawtooth shape.
+6. Does the tension last too long? Limit runs of hard or serious slides to about 3 and insert slides that are easy to listen to.
 
-確認を終えたアウトライン（1行1枚の表：番号、キーメッセージ、パート、想定時間）を利用者に見せ、合意を取ってからスライド本体を作ります。作り直しのコストが大きいのは構成の段階だからです。利用者が不在なら、そのまま進めて冒頭にアウトラインを載せます。
+Show the user the checked outline (a table with one row per slide: number, key message, part, estimated time) and get agreement before making the slides themselves, because rework is costliest at the structure stage. If the user is away, proceed and put the outline at the top.
 
-### 6. 導入と本題を設計する
+### 6. Design the introduction and body
 
-導入で達成することは2つです。
+The introduction has two goals.
 
-- 興味を引く：解決したい問題や疑問を明快に示す。1つの研究で解けることは小さいので、背景と先の見通しも添える。
-- 導入だけで要旨が分かる：技術的詳細を聞かないと何が言いたいか分からない、という形にしない。
+- Draw interest: show clearly the problem or question to solve. What one piece of research can solve is small, so add the background and outlook.
+- Convey the gist from the introduction alone: do not make it so the point is unclear until the technical details are heard.
 
-この2つを満たせば、導入は短いほど良く、1〜2枚でも構いません。どうしても長くなるなら2段階にし、まず分かりやすい目標を示してから本題への導入に入ります。
+As long as both are met, the shorter the introduction the better; 1 to 2 slides is fine. If it must be long, make it two stages: first show an easy-to-grasp goal, then introduce the main topic.
 
-本題は分量と難易度が膨らみがちです。説明するか迷ったトピックは削ります。迷うような内容は聴衆にも役立たないことが多いからです。トピックは絞り、残したものはある程度深く説明します。目安は「聴衆にわからせる必要はないが、わかった気にはさせる」です。
+The body tends to swell in volume and difficulty. Cut any topic you hesitated over explaining, since such content is often useless to the audience too. Narrow the topics and explain the remaining ones in reasonable depth. The guideline is 「聴衆にわからせる必要はないが、わかった気にはさせる」 (the audience need not fully understand, but should feel they did).
 
-### 7. 採用しなかった材料を扱う
+### 7. Handle unused material
 
-次のどれかを選びます。
+Choose one of these.
 
-- 関連研究や今後の課題で触れる（正攻法）。
-- 「時間の都合で触れない話」として1枚にまとめる（別に論文がある発表向け）。
-- 質疑用の補助スライドにする（以前の資料や、練習で削ったスライドがあるとき）。
-- 何もしない。取捨選択も設計の一部です。
+- Mention it in related work or future work (the standard way).
+- Collect it on one slide as 「時間の都合で触れない話」 (suited to talks with a separate paper).
+- Make it a backup slide for Q&A (when there are earlier materials or slides cut during practice).
+- Do nothing. Choosing what to drop is part of design.
 
-### 8. 各スライドを作る
+### 8. Make each slide
 
-最初から完璧を目指す必要はありません。ただし、次の点は押さえます。
+You need not aim for perfection at first. However, before making the slides, read `references/slide-details.md` and follow it. It covers the flow between slides, the amount of information and text, color, animation, figures and code, jokes, and specific slides (title, table of contents, ending, breaks).
 
-つながり
-- 各スライドがアウトラインのキーメッセージからずれていないか確かめます。
-- 前後は順接でつなぎます。逆接は聴衆の予想を外すので、本当に大事な所に取っておきます。使うときは前のスライドに予告を入れます。「Aは強力 → しかしAには問題がある」より「Aは強力だが問題もある → Aがうまくいかない例」の方が追いやすくなります。
+### 9. Review from the audience's viewpoint
 
-情報量と文字
-- 少なすぎるスライドは前後と統合し、多すぎるスライドは分けるより削ります。
-- スライドだけ見て意味が分かる程度の文章を書きます。聴衆は話をずっと聞いているわけではないからです。
-- 会場の最後列から楽に読める文字サイズにします。読まなくてよい細部を小さい字で載せるのはやめ、話し手用のメモはノート欄に書きます。
+Pretend you have forgotten the maker's intent and read through from the start as a first-time audience member.
 
-色
-- 色が見えなくても理解できるようにします。「赤い線は〜」という説明は避け、線種・ラベル・位置でも区別します。
-- 黄色や薄い紫は文字色に使いません。暗いプロジェクタで消えます。濃い赤・濃い青の背景も黒く潰れることがあります。
-- 区別は色よりフォントで付ける方が安全です。地の文・数式・コードでフォントを変え、同じ概念は同じフォントに統一します。
+- Can each part be spoken in the designed time?
+- Are the transitions natural and "and so" connections?
+- Is there anything tedious to explain, wasteful, or likely to be skipped without explanation?
+- Does it assume you will say things not written on the slides?
+- Does animation break the tempo?
+- Are the break points clear?
 
-アニメーション
-- 原則として使いません。見落とした聴衆に分からない情報が生まれるからです。1行ずつ表示するのは特に避けます。
-- 使ってよいのは、2枚分の内容を1枚に収めて注目の順序を示したいとき、聴衆の注意を集めた中心的な場面、見落としても問題ない賑やかしの3つです。使うときもステップ数を減らします。
+Where something is hard to talk through, fix the slide instead of covering with talk. If it takes too long, suspect too much content rather than too little practice.
 
-図・表・グラフ・コード
-- 図表で示せる内容は図表にします。ただし、図だけで意味が通らないなら補足の文を添え、グラフには大きな軸ラベルと凡例を付けます。
-- 説明しない情報を表やグラフに入れません。
-- コードは3〜4行までにし、必ず解説を付けます。
+In AI-written text, remove AI-like style such as stock phrases and excessive emphasis. For slides to be published, tell the user to check the display on both PC and smartphone.
 
-ジョーク
-- 導入や小休止で使い、説明の途中では使いません。滑ることも、受けすぎて内容を忘れさせることもあるからです。
+## Output
 
-特定のスライド
-- タイトル：30秒ほど話せる内容にします。タイトルを普通の言葉で言い直す程度の、易しい説明にします。
-- 目次：タイトル直後の目次スライドは作りません。聴衆はまだ目次を理解できず、「動機・手法・実験・まとめ」のような目次は情報がありません。必要なら導入の終わりに「この問題を解くには次の4段階が要る」という形で内容として示します。
-- 「ご清聴ありがとうございました」だけのスライドは作りません。最後の内容を画面から消し、質疑の質を下げるからです。まとめスライドを最後にします。
-- 小休止：話題の切れ目を決めておきます。長い発表では「ここまでのまとめ」のスライドを置きます。
+Besides the slides, attach notes to each slide (key points to say and estimated time). Finally, briefly append the outline table and a list of any assumptions made.
 
-### 9. 聴衆の立場で見直す
+## When reviewing existing slides
 
-作り手の意図を忘れたつもりで、初めて見る聴衆として頭から通して読みます。
+Confirm the premises in step 1, then give findings from the viewpoints of step 5 (check the outline) and steps 8 and 9. Order findings by importance, and for each write which slide has what problem, why it is a problem, and how to fix it. Handle time overrun, missing essentials, and breaks in the story before color or fonts.
 
-- 各パートが設計どおりの時間で話せるか。
-- 前後のつながりは自然で、順接になっているか。
-- 説明が面倒な所、無駄な所、説明せずに飛ばしそうな要素はないか。
-- スライドに書いていないことを話す前提になっていないか。
-- アニメーションがテンポを崩していないか。
-- 小休止の位置は明らかか。
+## When asked about preparing to present
 
-話しにくい所は、トークで補うのではなくスライドを直します。時間がかかりすぎるなら、練習不足ではなく内容の多すぎを疑います。
+If asked for advice on practice or delivery after making slides, read `references/delivery.md` and convey what it says.
 
-AIで書いた文は、決まり文句や過剰な強調などのAIらしい文体を消します。公開するスライドは、PCとスマホの両方で表示を確認するよう伝えます。
+## Sources
 
-## 出力
+This procedure is based on the ideas of these 2 materials.
 
-スライド本体に加えて、各スライドにノート（話す内容の要点と想定時間）を付けます。最後に、アウトラインの表と、置いた仮定があればその一覧を短く添えます。
-
-## 既存のスライドを見直すとき
-
-手順1の前提を確認してから、手順5（アウトラインの確認）と手順8・9の観点で指摘します。指摘は重要度の高い順に並べ、それぞれに「どのスライドの何が、なぜ問題で、どう直すか」を書きます。時間超過、伝えるべきことの欠落、ストーリーの断絶を、色やフォントより先に扱います。
-
-## 発表の準備について聞かれたとき
-
-スライドを作ったあとに練習や本番の助言を求められたら、次を伝えます。
-
-- 練習は3段階で、最低4回、基本は10回以上。
-  1. 完成直後に一度通して、意図どおりに作れたかを確かめる。
-  2. 一晩以上（できれば1週間）寝かせてから本格的に練習し、話しにくい所はスライドを直す。このため、スライドは発表の1〜2週間前に形にしておく。同僚に見てもらうとさらに良い。
-  3. 最後に、すらすら話すための練習を、前日の寝る前と当日の起床直後にする。調子の悪い状態でも話せるようにするため。
-- 直前：導入（タイトルと1枚目）だけを確認し、頭が真っ白でも話せるようにする。全スライドを何度も見返すのは避ける。体を動かして緊張をほぐす。
-- 本番で気をつけるのは2つ。一番遠い人に届く大きな声と、聴衆の方を向くこと。言い間違いは気にしなくてよい。原則として立って話す。
-- 時間：終盤に入った所で一度だけ時計を見る。足りなければ話す速さを上げるのではなく内容を省く（まとめは表示だけで終えてよい）。
-- 質疑：Yes/Noで答えられる質問にはYes/Noで答え、質問は文字どおりに受け取り、知らないことは知らないと言う。長くなりそうなら個別の議論に回す。ただし卒論・修論審査では個別の議論に回せないので、きちんと答える。
-- オンライン：聴衆の注意が散りやすいので対面より難しい。マイクの音質を一度録音して確かめる。画面の発色が良い分、1枚の情報を少し増やせるが、増やしすぎない。
-
-## 出典
-
-この手順は、次の2つの資料の考え方をもとにまとめたものです。
-
-- 「良い発表をするために」（ソフトウェア科学・プログラミング言語分野の研究者による資料。Simon Peyton Jones「How to give a great research talk」の影響を受けている）
-- yoshikoさん「伝わる発信のつくりかた」（Zennfes 2026） https://yoshiko-pg.github.io/talks/zennfes-2026/
+- 「良い発表をするために」 (material by a researcher in software science and programming languages, influenced by Simon Peyton Jones, "How to give a great research talk")
+- yoshikoさん「伝わる発信のつくりかた」 (Zennfes 2026) https://yoshiko-pg.github.io/talks/zennfes-2026/
